@@ -1,0 +1,19 @@
+{
+  "name": "@polyarb/polymarket-client",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@ethersproject/providers": "^5.8.0",
+    "@ethersproject/wallet": "^5.8.0",
+    "@polyarb/strategy-core": "workspace:*",
+    "@polyarb/utils": "workspace:*",
+    "@polymarket/clob-client": "^5.2.3",
+    "axios": "^1.8.2",
+    "ws": "^8.18.1"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  }
+}

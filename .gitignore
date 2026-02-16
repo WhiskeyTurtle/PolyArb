@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.local
+coverage
+*.log
+.tmp_py_clob_client
+.tmp_ts_clob_client
+KILL_SWITCH
